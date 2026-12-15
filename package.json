@@ -1,0 +1,17 @@
+{
+  "name": "@jmjlabs/app-loom-clone",
+  "version": "1.0.0",
+  "description": "Browser-native asynchronous screen, camera PiP & microphone recording studio featuring real-time Canvas 2D stream compositing, non-destructive trim/chapter timelines, WebVTT export, and IndexedDB clip persistence.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "bun run scripts/build.ts",
+    "test": "bun test",
+    "typecheck": "bunx tsc --noEmit",
+    "lint": "bunx tsc --noEmit"
+  },
+  "devDependencies": {
+    "bun-types": "^1.2.0",
+    "typescript": "^5.7.0"
+  }
+}
